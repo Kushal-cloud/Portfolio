@@ -1,0 +1,47 @@
+@font-face{font-family:Inter;src:url(inter.woff2);font-weight:100 900;font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{font:16px/1.6 Inter,Arial,sans-serif;letter-spacing:-.015em;color:#404957;background:#f5f7fc}
+main,nav{width:min(880px,94%);margin:auto}
+main{background:white;padding:clamp(28px,6vw,76px);border-radius:18px;margin-bottom:64px;box-shadow:0 10px 40px #1728550b}
+nav, h3{display:flex;justify-content:space-between;align-items:center;gap:12px}
+nav{padding:22px 0;font-size:15px}
+nav a:last-child{color:white;background:#1949ed;border-radius:9px;padding:10px 16px}
+a,span,h2{color:#1549d8}
+a{text-decoration:none;font-weight:570}
+a:hover{text-decoration:underline}
+h1,h3,b,dt{color:#111621}
+h1{font-size:clamp(42px,6vw,62px);font-weight:680;letter-spacing:-.065em;line-height:1.1}
+header p{font-size:1.17em;margin:12px 0;max-width:57ch}
+address{display:flex;flex-wrap:wrap;gap:6px 20px;font-style:normal;font-size:.92em}
+section{border-top:1px solid #d6ddea;margin-top:30px;padding-top:23px}
+h2{text-transform:uppercase;letter-spacing:.11em;font-size:.81em;margin-bottom:14px}
+h3{font-size:1.18em;letter-spacing:-.03em;line-height:1.35;font-weight:650}
+time{color:#596477;font-weight:500;letter-spacing:0;font-size:.78em;white-space:nowrap}
+section p,b{display:block;margin-top:6px}
+b,dt{font-weight:580}
+p+h3{margin-top:22px}
+dl{display:grid;grid-template-columns:8em 1fr;gap:5px}
+@media screen and (max-width:680px){
+body{background:white}nav,main{width:90%}main{padding:18px 0;box-shadow:none}
+h3{display:block}time{display:block;margin-top:5px}dl{display:block}dd+dt{margin-top:10px}
+address{gap:6px 16px}address a:first-child{width:100%}
+}
+@media screen and (prefers-reduced-motion:no-preference){
+@view-transition{navigation:auto}
+main{animation:arrive .45s ease-out}
+@keyframes arrive{from{opacity:0;transform:translateY(14px)}}
+}
+@page{size:A4;margin:14mm 16mm}
+@media print{
+body{background:white;font-size:11pt;line-height:1.47;print-color-adjust:exact}
+main{width:auto;padding:0;margin:0;box-shadow:none}
+nav{display:none}
+h1{font-size:32pt}
+header p{font-size:11pt;margin:9pt 0;max-width:none}
+section{margin-top:16pt;padding-top:12pt}
+h2{margin-bottom:6pt;font-size:9pt}
+h3{font-size:12pt}
+p+h3{margin-top:10pt}
+section p,b{margin-top:3pt}
+dl{gap:2pt}
+}

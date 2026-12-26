@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kushal Jain — AI &amp; Quantum Machine Learning</title>
+<meta name="description" content="Kushal Jain’s projects in quantum machine learning, computer vision, and real-time speech enhancement.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="feedback.css">
+<script defer src="feedback.js"></script>
+<link rel="preload" as="font" type="font/woff2" href="inter.woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="art.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body id="home">
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol><symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol></svg>
+<header><div class="wrap bar">
+<a class="brand" href="#home"><img src="mark.svg" width="34" alt="">Kushal Jain</a>
+<nav id="nav"><a class="active" href="#home">Home</a><a href="#work">Projects</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#certificates">Certificates</a></nav>
+<a href="#contact" class="button dark">Get in touch <svg><use href="#arrow"/></svg></a>
+<button class="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div class="intro">
+<div class="label">Hello, I’m</div>
+<h1>Kushal Jain<span>.</span></h1>
+<h2>AI &amp; Data Science Student</h2>
+<p>I study how AI handles noise, from background chatter on a call to errors in a quantum circuit.</p>
+<div class="actions"><a class="button blue" href="#work">View projects <svg><use href="#down"/></svg></a><a class="button outline" href="resume.html"><svg viewBox="0 0 24 24"><path d="M6 2h8l5 5v15H5V2z M13 2v6h6M8 12h8m-8 5h6"/></svg>Résumé</a></div>
+<div class="social">
+<a href="https://github.com/Kushal-cloud" aria-label="GitHub"><svg viewBox="0 0 24 24" class="solid"><path d="M12 .6a11.7 11.7 0 0 0-3.7 22.8c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.5-1.4-1.3-1.7-1.3-1.7-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.3 1.8 1.3 1.1 1.8 2.8 1.3 3.5 1 .1-.7.4-1.3.8-1.6-2.6-.3-5.4-1.3-5.4-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.5 5 18.5 5.2 18.5 5.2c.6 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.5-2.8 5.5-5.4 5.8.4.4.8 1.1.8 2.2v3.2c0 .3.2.7.8.6A11.7 11.7 0 0 0 12 .6"/></svg></a>
+<a href="https://www.linkedin.com/in/kushaljain25/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" class="solid"><path fill-rule="evenodd" d="M2 1h20q1 0 1 1v20q0 1-1 1H2q-1 0-1-1V2q0-1 1-1zm2 8v11h3.4V9zm1.7-5.5a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM10 9v11h3.4v-6c0-3 3.5-3 3.5 0v6h3.4v-6.8c0-5.3-5.4-5.1-7-2.8V9z"/></svg></a>
+<a href="mailto:kushalj592@gmail.com" aria-label="Email Kushal"><svg viewBox="0 0 24 24"><rect x="1.5" y="4" width="21" height="16" rx="3"/><path d="m2 6 10 7 10-7"/></svg></a>
+</div>
+</div>
+<figure>
+<canvas id="art" aria-label="An evolving wave field with orbiting particles. Move your pointer or swipe horizontally to rotate."></canvas>
+<i></i><i></i><i></i><i></i>
+<button id="motion" aria-label="Pause animation"></button>
+</figure>
+</section>
+<section id="work" class="block">
+<div class="heading"><h2>Selected projects<span>.</span></h2><div class="filters" role="group" aria-label="Filter projects"><button aria-pressed="true">All</button><button aria-pressed="false">Finance</button><button aria-pressed="false">Quantum</button><button aria-pressed="false">Audio</button></div></div>
+<div class="projects">
+<button class="card" data-type="Audio" data-popup="audio">
+<div class="cover audio"><canvas aria-hidden="true"></canvas><small>01 / AUDIO SYSTEMS</small></div>
+<h3>Two-way ANC communication <svg><use href="#arrow"/></svg></h3><p>Real-time speech enhancement and encrypted audio on Jetson Nano.</p></button>
+<button class="card" data-type="Quantum" data-popup="quantum">
+<div class="cover quantum"><canvas aria-hidden="true"></canvas><small>02 / RESEARCH</small></div>
+<h3>Noise resilience in quantum CNNs <svg><use href="#arrow"/></svg></h3><p>Comparing classical and 9-qubit neural networks on brain MRI scans.</p></button>
+<button class="card" data-type="Finance" data-popup="markets">
+<div class="cover markets"><canvas aria-hidden="true"></canvas><small>03 / MACHINE LEARNING</small></div>
+<h3>Multi-asset trading backtester <svg><use href="#arrow"/></svg></h3><p>A Streamlit dashboard for testing trading signals on historical market data.</p></button>
+</div>
+</section>
+<section class="block split" id="about"><h2>About me<span>.</span></h2><div>
+<p>I’m a third-year AI and Data Science student in Baramati, Maharashtra. I study how well models perform when their inputs get noisy.</p>
+<p>For speech, I’ve trained models to separate voices from background noise. For medical imaging, I’ve studied how noise in MRI scans and quantum circuits affects classification.</p>
+<h3>Education</h3><p>B.Tech in Artificial Intelligence &amp; Data Science<br>Vidya Pratishthan’s Kamalnayan Bajaj Institute of Engineering and Technology, Baramati</p>
+<b>2024 – 2028 · CGPA 8.25 / 10</b>
+</div></section>
+<section class="block split" id="experience"><h2>Experience<span>.</span></h2><div><div class="label">Summer 2026</div><h3>Quantum Computing Research Intern</h3><b>COEP Technological University, Pune</b>
+<p>I developed parameterized quantum circuits for image classification using hybrid classical and quantum optimization. In Qiskit Aer, I simulated depolarizing, phase-flip, and readout errors to study how the circuits behave under realistic noise.</p>
+<details><summary>Awards &amp; leadership</summary><p>Second prize at the institutional level of SIH 2026. Selected for the Aavishkar 2026 zonal round. Served on the web development team at Google Developer Groups on Campus.</p></details>
+</div></section>
+<section class="block" id="certificates" aria-labelledby="cert-title">
+<h2 id="cert-title">Certificates<span>.</span></h2>
+<div class="featured-certs">
+<a class="credential" href="certificates/coep-internship.pdf">
+<span class="paper"><img loading="lazy" src="certificates/coep-internship.jpg" alt=""></span><span class="cert-copy"><strong>Research Internship</strong><span>COEP Technological University · May–Jul 2026</span></span>
+<span class="cert-action">PDF <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+<a class="credential" href="certificates/gdg-webdev.pdf">
+<span class="paper"><img loading="lazy" src="certificates/gdg-webdev.jpg" alt=""></span><span class="cert-copy"><strong>WebDev Core Team</strong><span>GDG on Campus · VPKBIET, Baramati</span></span>
+<span class="cert-action">PDF <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+<a class="credential" href="certificates/sih-2026.pdf">
+<span class="paper"><img loading="lazy" src="certificates/sih-2026.jpg" alt=""></span><span class="cert-copy"><strong>Internal Smart India Hackathon</strong><span>Second place · Sep 2026</span></span>
+<span class="cert-action">PDF <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+</div>
+<details class="more-certs">
+<summary><span>More certificates</span><span class="cert-count">12 PDFs</span></summary>
+<div class="cert-list">
+<a class="credential" href="certificates/nptel-python-for-data-science.pdf">
+<span class="cert-copy"><strong>Python for Data Science</strong><span>NPTEL Elite · IIT Madras · Jul–Aug 2025</span></span>
+<span class="cert-action">PDF <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+<a class="credential" href="certificates/honeywell-cybersecurity.pdf">
+<span class="cert-copy"><strong>Future Skills Edge in Cybersecurity</strong><span>Honeywell &amp; BharatCares · 80 hours · Oct 2026</span></span>
+<span class="cert-action">PDF <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+<a class="credential" href="certificates/aavishkar-2026.pdf">
+<span class="cert-copy"><strong>Aavishkar Institute Level Competition</strong><span>VPKBIET · Participation · Sep 2026</span></span>
+<span class="cert-action">PDF <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+<a class="credential" href="certificates/python-essentials-1.pdf">
+<span class="cert-copy"><strong>Python Essentials 1</strong><span>Cisco Networking Academy · Oct 2025</span></span>
+<span class="cert-action">PDF <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+<a class="credential" href="certificates/cpp-essentials-2.pdf">
+<span class="cert-copy"><strong>C++ Essentials 2</strong><span>Cisco Networking Academy · Oct 2025</span></span>
+<span class="cert-action">PDF <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+<a class="credential" href="certificates/iot.pdf">
+<span class="cert-copy"><strong>Introduction to IoT and Digital Transformation</strong><span>Cisco Networking Academy · Oct 2025</span></span>
+<span class="cert-action">PDF <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+<a class="credential" href="certificates/data-science-landscape.pdf">
+<span class="cert-copy"><strong>Data Science Landscape</strong><span>IBM SkillsBuild · Oct 2025</span></span>
+<span class="cert-action">PDF <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+<a class="credential" href="certificates/tableau.pdf">
+<span class="cert-copy"><strong>Introduction to Tableau Desktop</strong><span>IBM SkillsBuild · Oct 2025</span></span>
+<span class="cert-action">PDF <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+<a class="credential" href="certificates/sih-2025.pdf">
+<span class="cert-copy"><strong>Internal Smart India Hackathon</strong><span>VPKBIET · Participation · Sep 2025</span></span>
+<span class="cert-action">PDF <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+<a class="credential" href="certificates/cpp-essentials-1.pdf">
+<span class="cert-copy"><strong>C++ Essentials 1</strong><span>Cisco Networking Academy · Apr 2025</span></span>
+<span class="cert-action">PDF <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+<a class="credential" href="certificates/cpp-bootcamp.pdf">
+<span class="cert-copy"><strong>C++ Bootcamp</strong><span>LetsUpgrade · Apr 2025</span></span>
+<span class="cert-action">PDF <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+<a class="credential" href="certificates/cyber-mystery.pdf">
+<span class="cert-copy"><strong>Cyber Mystery: Crack the Case</strong><span>Student Association of Artificial Intelligence · Participation</span></span>
+<span class="cert-action">PDF <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+</div>
+</details>
+</section>
+<section class="block split"><h2>Technical skills<span>.</span></h2><div>
+<h3>Machine learning &amp; vision</h3><p>PyTorch, scikit-learn, OpenCV, NumPy, Pandas, Matplotlib, Seaborn</p>
+<h3>Quantum computing</h3><p>Qiskit, Qiskit Aer, Qiskit Machine Learning, variational circuits, noise modeling</p>
+<h3>Languages &amp; infrastructure</h3><p>Python, JavaScript, SQL, HTML, CSS, Bash, Git, GitHub, Linux, Docker</p>
+</div></section>
+<section class="block split" id="contact"><h2>Get in touch<span>.</span></h2><div><p>I’m looking for opportunities in AI, machine learning, and quantum research.</p><a class="link" href="mailto:kushalj592@gmail.com">kushalj592@gmail.com ↗</a><div class="social"><a href="https://github.com/Kushal-cloud">GitHub ↗</a><a href="https://www.linkedin.com/in/kushaljain25/">LinkedIn ↗</a></div></div></section>
+</main>
+<footer class="wrap">© Kushal Jain <a href="#home">Back to top ↑</a></footer>
+<dialog id="audio"><button class="close" aria-label="Close">×</button><div class="label">Audio systems · 2026</div><h2>Two-way ANC communication</h2>
+<p>I built a full-duplex voice system so both speakers can talk at once. Adaptive NLMS echo cancellation and DeepFilterNet3 suppress echo and background noise. Voice activity, double-talk, and signal-to-noise estimates guide the processing.</p>
+<h3>Training and evaluation</h3><p>I fine-tuned DeepFilterNet3 on noisy speech from −100 to +40 dB SNR and evaluated speech quality and intelligibility with SNR, PESQ, and STOI.</p>
+<h3>Deployment</h3><p>The pipeline uses 48 kHz Opus audio, encrypted UDP transport with AES-256-GCM, and a jitter buffer for packet loss. I built a native libdf.so backend with ONNX and TensorRT export for Jetson Nano.</p>
+<a class="link" href="https://github.com/Kushal-cloud/anc-comm">View GitHub repository ↗</a></dialog>
+<dialog id="quantum"><button class="close" aria-label="Close">×</button><div class="label">Manuscript · 2026</div><h2>Noise resilience in quantum CNNs</h2>
+<p>I compared a classical CNN with a 9-qubit quantum CNN on four MRI classes covering glioma, meningioma, pituitary tumors, and scans without tumors.</p>
+<h3>Experimental design</h3><p>I tested Rx, ZZ, and hybrid Angle+ZZ encodings with a trainable variational circuit and per-class Pauli-Z measurements.</p>
+<h3>Noise conditions</h3><p>I evaluated Gaussian, Poisson, and Rician noise on images, alongside depolarizing, phase-flip, and readout errors in quantum simulations.</p><b>Qiskit · PyTorch · scikit-learn · LaTeX</b></dialog>
+<dialog id="markets"><button class="close" aria-label="Close">×</button><div class="label">Machine learning · 2025</div><h2>Multi-asset trading backtester</h2>
+<p>I built a Streamlit dashboard to test machine learning signals across stocks, crypto, forex, and CFDs using historical data.</p>
+<h3>Pipeline</h3><p>I separated ingestion, ICT/SMC feature engineering, signal generation, and backtesting into modules for comparing strategies and reviewing risk metrics.</p>
+<h3>Testing</h3><p>I added unit tests for feature engineering and the backtest engine, automated checks with GitHub Actions, and packaged the application in Docker.</p><b>Python · yfinance · scikit-learn · Streamlit</b></dialog>
+</body></html>

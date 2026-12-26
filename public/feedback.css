@@ -1,0 +1,50 @@
+@media (hover:hover) and (pointer:fine){
+  html,body{cursor:url("cursor.svg") 17 17,auto}
+  body :is(p,dd,dt,address,h1,h2,h3,b,time,.label){cursor:url("text.svg") 16 16,text}
+  body :is(a,button,summary),body :is(a,button,summary) *{cursor:url("hand.svg") 19 19,pointer}
+  body button p{cursor:inherit}
+}
+@media (prefers-reduced-motion:no-preference){
+  a,button,summary{transition-property:color,background-color,scale;transition-duration:.14s}
+  :is(a,button,summary):active{scale:.965;transition-duration:55ms}
+  .tap-pulse{
+    position:fixed;pointer-events:none;z-index:100;
+    width:34px;height:34px;
+    margin:-17px;animation:tap .34s ease-out forwards;
+  }
+  @keyframes tap{
+    from{transform:scale(.28);opacity:1}
+    to{transform:scale(1.45);opacity:0}
+  }
+  .tap-pulse::before,.tap-pulse::after{
+    content:"";position:absolute;inset:24% -10%;border:1.6px solid #2454fa;
+    border-radius:50%;transform:rotate(-39deg);
+  }
+  .tap-pulse::after{transform:rotate(39deg);border-color:#813aff}
+}
+.cursor-flame{
+  position:fixed;left:0;top:0;width:440px;height:440px;
+  opacity:0;pointer-events:none;z-index:90;
+}
+@media(prefers-reduced-motion:reduce){.cursor-flame{display:none}}
+
+@media screen{
+  .reading-progress{
+    position:fixed;inset:0 0 auto;height:3px;z-index:6;
+    pointer-events:none;transform-origin:left;transform:scaleX(0);
+    background:linear-gradient(90deg,#167dfa,#3453ff 58%,#8a40ff);
+  }
+  header>.reading-progress{position:absolute;top:auto;bottom:-1px}
+  .scroll-orbit{
+    position:fixed;top:0;left:0;z-index:95;pointer-events:none;
+    width:48px;height:48px;margin:-24px;opacity:0;transition:opacity .32s;
+    box-sizing:border-box;border:1px solid #515aff4a;border-radius:50%;
+  }
+  .scroll-orbit.active{opacity:1;transition-duration:.08s}
+  .scroll-orbit::before,.scroll-orbit::after{
+    content:"";position:absolute;width:6px;height:6px;top:-3px;left:20px;
+    border-radius:50%;background:#2454fa;box-shadow:0 0 7px #3477ff99;
+  }
+  .scroll-orbit::after{top:43px;background:#8840ff;box-shadow:0 0 7px #8840ff99}
+}
+@media(prefers-reduced-motion:reduce){.scroll-orbit{display:none}}
